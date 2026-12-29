@@ -13,8 +13,8 @@ export default defineConfig({
         "./ProcessVy": "./src/components/ProcessVy.vue",
       },
       shared: {
-        vue: { singleton: true, requiredVersion: "^3.5.24" },
-        "@fkui/vue": { singleton: true, requiredVersion: "^6.26.0" },
+        vue: { singleton: true, requiredVersion: "^3.5.40" },
+        "@fkui/vue": { singleton: true, requiredVersion: "^6.65.0" },
       },
       manifest: true,
       publicPath: "auto",

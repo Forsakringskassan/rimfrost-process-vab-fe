@@ -95,6 +95,14 @@ bredvid uppgiftens mikrofrontend. Mikrofrontenden hämtar processens steg via si
 - **PVABFE-NFR-02.3** Animationerna ska stängas av när användaren har valt minskad rörelse
   (`prefers-reduced-motion`).
 
+### PVABFE-NFR-03 — FKUI-version och delade beroenden
+
+- **PVABFE-NFR-03.1** Mikrofrontenden ska ange alla `@fkui/*`-paket med exakt samma version som
+  handläggarportalen (i dag `6.65.0`) och `vue` `^3.5.40`, så att det som byggs och testas här är
+  samma version som körs i portalen.
+- **PVABFE-NFR-03.2** Module federation-konfigurationen ska dela `@fkui/vue` som singleton med
+  `requiredVersion` `^6.65.0` och `vue` med `requiredVersion` `^3.5.40`.
+
 ---
 
 ## API-gränssnitt (översikt)
