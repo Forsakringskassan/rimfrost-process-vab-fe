@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-process-vab-fe.
 
+## 0.1.0 (2026-12-29)
+
+### Features
+
+-  uppgradera FKUI till 6.65.0 och vue till ^3.5.40 (FKPOC-1645) ([7ef89](https://github.com/Forsakringskassan/rimfrost-process-vab-fe/commit/7ef89be9bdac79c) LisaWedin_Ductus)  
+
+### Other changes
+
+
+## rimfrost-1_3 (2026-11-13)
+
 ## 0.0.1 (2026-11-13)
 
 ### Features
